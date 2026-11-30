@@ -43,15 +43,19 @@ See the [API guide](shine-omics-pypi/README.md),
 Each notebook contains saved outputs, model replay, five-fit metrics, spatial
 maps, attention weights, and the measured molecular panels for its section.
 
-| Section | Figure | Notebook | K | Loss | L2 | Spatial floor |
-|---|---:|---|---:|---|---|---:|
-| A1 / mPD1 | 2 | [A1](notebooks/01_A1_SHINE.ipynb) | 11 | Original | On | 0 |
-| B1 / mPD3 | 2 | [B1](notebooks/02_B1_SHINE.ipynb) | 11 | Original | On | 0 |
-| C1 / mPD4 | 2 | [C1](notebooks/03_C1_SHINE.ipynb) | 11 | Original | Off | 0 |
-| mPD3 substantia nigra | 3 | [mPD3](notebooks/04_mPD3_SN_SHINE.ipynb) | 11 | Original | On | 0 |
-| mPD4 substantia nigra | 3 | [mPD4](notebooks/05_mPD4_SN_SHINE.ipynb) | 11 | Original | On | 0 |
-| LC091 lung cancer | 4 | [LC091](notebooks/06_LC091_SHINE.ipynb) | 5 | Reconstruction | Off | 0.5 |
-| BC_515_S1 breast cancer | 5 | [BC_515_S1](notebooks/07_BC_515_S1_SHINE.ipynb) | 7 | Reconstruction | Off | 0 |
+| Section | Figure | Notebook | K | Loss | L2 | Local neighbors | Spatial floor |
+|---|---:|---|---:|---|---|---:|---:|
+| A1 / mPD1 | 2 | [A1](notebooks/01_A1_SHINE.ipynb) | 11 | Original | On | 4 | 0 |
+| B1 / mPD3 | 2 | [B1](notebooks/02_B1_SHINE.ipynb) | 11 | Original | On | 4 | 0 |
+| C1 / mPD4 | 2 | [C1](notebooks/03_C1_SHINE.ipynb) | 11 | Original | Off | 4 | 0 |
+| mPD3 substantia nigra | 3 | [mPD3](notebooks/04_mPD3_SN_SHINE.ipynb) | 11 | Original | On | 6 | 0 |
+| mPD4 substantia nigra | 3 | [mPD4](notebooks/05_mPD4_SN_SHINE.ipynb) | 11 | Original | On | 6 | 0 |
+| LC091 lung cancer | 4 | [LC091](notebooks/06_LC091_SHINE.ipynb) | 5 | Reconstruction | Off | 6 | 0.5 |
+| BC_515_S1 breast cancer | 5 | [BC_515_S1](notebooks/07_BC_515_S1_SHINE.ipynb) | 7 | Reconstruction | Off | 6 | 0 |
+
+Local neighbors exclude the paired spot. Full settings are in
+[`sections.json`](notebooks/sections.json) and the packaged
+[`revision_figures.json`](shine-omics-pypi/configs/revision_figures.json).
 
 All use 128-dimensional embeddings, 120 epochs, hypergraph propagation, and
 final ReLU. Cross-modal attention uses self+4 in A1/B1/C1 and self+6 elsewhere;
