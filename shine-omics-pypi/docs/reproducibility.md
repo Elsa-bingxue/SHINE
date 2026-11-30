@@ -43,9 +43,12 @@ it is separate from a new end-to-end training run.
 ## Propagation
 
 The hypergraph incidence matrix defines a fixed normalized propagation
-operator. This uses multi-node neighborhood information but is algebraically
-identical to graph propagation with the same operator. No unique nonlinear
-higher-order expressivity is claimed for this implementation.
+operator from shared membership in molecular neighborhoods. It is
+algebraically identical to GCN propagation with the same operator. The
+forward/gradient equivalence check is distinct from the ordinary pairwise
+GCN ablation, which constructs a separate symmetrized molecular kNN graph
+from the same balanced PCs and approximately matches mean graph degree.
+Neither control establishes unique nonlinear higher-order expressivity.
 
 ## Legacy code
 

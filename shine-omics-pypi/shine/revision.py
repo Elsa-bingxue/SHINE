@@ -195,7 +195,7 @@ class RevisionSHINE(Encoder_overall):
 
     def forward(self, rna, msi, coordinates, feature_graph_rna, feature_graph_msi,
                 spatial_graph, *, causal_mask, propagation):
-        """Use fixed H5+20 propagation and local self+6 mask for existing runs.
+        """Use the supplied fixed propagation and cross-modal attention mask.
 
         No annotated regions or pathology labels are accepted here. ``propagation``
         is Dv^-1/2 H De^-1 H.T Dv^-1/2, computed once from the supplied inputs.

@@ -44,8 +44,13 @@ each is normalized separately immediately before concatenation. Fusion is
 $$A_H=D_v^{-1/2}HD_e^{-1}H^\mathsf{T}D_v^{-1/2},\qquad Z_H=\operatorname{ReLU}(A_HZ_CW_H).$$
 
 Degrees include a $10^{-6}$ offset. Fusion dropout is zero in the main figure
-settings. The fixed incidence-derived operator is equivalent to a GCN supplied
-with $A_H$; it has no learned intermediate hyperedge state.
+settings. Higher-order refers to multi-spot membership in the molecular
+neighborhoods represented by $H$. The fixed incidence-derived operator is
+equivalent to a GCN supplied with $A_H$; it has no learned intermediate hyperedge
+state. The ordinary GCN ablation constructs a separate symmetrized pairwise graph
+from the same balanced molecular PCs, with approximately matched mean degree.
+It is distinct from both the fixed-operator equivalence check and the spatial
+encoder graph.
 
 ## Reconstruction and losses
 
