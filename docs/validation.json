@@ -1,93 +1,109 @@
 {
-  "date": "2026-11-25",
-  "package_version": "0.1.0",
-  "source_matches_pypi_wheel": true,
+  "date": "2026-11-30",
+  "package_version": "0.1.1",
+  "scope": "Source, configuration, test and numerical consistency checks. No fresh training runs were performed for this audit.",
   "unit_tests": {
-    "passed": 23,
+    "run": 25,
+    "passed": 24,
     "skipped": 1,
-    "skip_reason": "Historical regression requires the optional frozen experiment source."
-  },
-  "data_archive_files_verified": 105,
-  "notebook_saved_model_replays": [
-    {
-      "notebook": "01_A1_SHINE.ipynb",
-      "spots": 2204,
-      "embedding_max_abs_error": 0.0,
-      "figure_labels_exact": true,
-      "measured_molecular_shape": [
-        2204,
-        12
-      ]
-    },
-    {
-      "notebook": "02_B1_SHINE.ipynb",
-      "spots": 2455,
-      "embedding_max_abs_error": 0.0,
-      "figure_labels_exact": true,
-      "measured_molecular_shape": [
-        2455,
-        12
-      ]
-    },
-    {
-      "notebook": "03_C1_SHINE.ipynb",
-      "spots": 2378,
-      "embedding_max_abs_error": 0.0,
-      "figure_labels_exact": true,
-      "measured_molecular_shape": [
-        2378,
-        12
-      ]
-    },
-    {
-      "notebook": "04_mPD3_SN_SHINE.ipynb",
-      "spots": 2915,
-      "embedding_max_abs_error": 0.0,
-      "figure_labels_exact": true,
-      "measured_molecular_shape": [
-        2915,
-        10
-      ]
-    },
-    {
-      "notebook": "05_mPD4_SN_SHINE.ipynb",
-      "spots": 3021,
-      "embedding_max_abs_error": 0.0,
-      "figure_labels_exact": true,
-      "measured_molecular_shape": [
-        3021,
-        10
-      ]
-    },
-    {
-      "notebook": "06_LC091_SHINE.ipynb",
-      "spots": 2141,
-      "embedding_max_abs_error": 0.0,
-      "figure_labels_exact": true,
-      "measured_molecular_shape": [
-        2141,
-        12
-      ]
-    },
-    {
-      "notebook": "07_BC_515_S1_SHINE.ipynb",
-      "spots": 3508,
-      "embedding_max_abs_error": 0.0,
-      "figure_labels_exact": true,
-      "measured_molecular_shape": [
-        3508,
-        12
-      ]
-    }
-  ],
-  "scope": "Saved-model replay from the extracted release archive. Fresh-training reproducibility is documented separately.",
-  "notebook_display": {
-    "geometry_matches_manuscript": true,
-    "sections": 7,
-    "labels_and_numeric_outputs_unchanged": true
+    "failed": 0,
+    "skip_reason": "Optional historical regression source is not installed."
   },
   "equation_checks": {
-    "configurations": 12,
-    "graph_attention_fusion_losses": "passed"
+    "configurations": 48,
+    "passed": true,
+    "includes": [
+      "coordinate projection",
+      "graph normalization",
+      "incidence construction",
+      "propagation",
+      "attention",
+      "losses"
+    ]
+  },
+  "pypi": {
+    "latest_version": "0.1.1",
+    "files": [
+      {
+        "filename": "shine_omics-0.1.1-py3-none-any.whl",
+        "sha256": "cc5bb07f5da6869f1ce112ab422d8e8457758d13aa1435098ca51f3a472a1c76"
+      },
+      {
+        "filename": "shine_omics-0.1.1.tar.gz",
+        "sha256": "f517206281e5896f1b10710a6c83837280f6646e61fb17d372f9e64471856c76"
+      }
+    ],
+    "bundled_release_hashes_match": true
+  },
+  "notebook_saved_model_replays": {
+    "date": "2026-11-27",
+    "scope": "Previously completed saved-checkpoint replay under version 0.1.1, not new training.",
+    "sections": [
+      {
+        "section": "A1",
+        "spots": 2204,
+        "embedding_max_abs_error": 0.0,
+        "figure_labels_exact": true
+      },
+      {
+        "section": "B1",
+        "spots": 2455,
+        "embedding_max_abs_error": 0.0,
+        "figure_labels_exact": true
+      },
+      {
+        "section": "C1",
+        "spots": 2378,
+        "embedding_max_abs_error": 0.0,
+        "figure_labels_exact": true
+      },
+      {
+        "section": "mPD3_SN",
+        "spots": 2915,
+        "embedding_max_abs_error": 7.450580596923828e-08,
+        "figure_labels_exact": true
+      },
+      {
+        "section": "mPD4_SN",
+        "spots": 3021,
+        "embedding_max_abs_error": 7.450580596923828e-08,
+        "figure_labels_exact": true
+      },
+      {
+        "section": "LC091",
+        "spots": 2141,
+        "embedding_max_abs_error": 7.450580596923828e-08,
+        "figure_labels_exact": true
+      },
+      {
+        "section": "BC_515_S1",
+        "spots": 3508,
+        "embedding_max_abs_error": 1.043081283569336e-07,
+        "figure_labels_exact": true
+      }
+    ]
+  },
+  "current_manuscript_consistency": {
+    "numerical_checks": 63,
+    "failures": 0,
+    "notebook_source_and_configuration_match": true,
+    "figure1_sha256": "49d64ad8ac0c1c6755295ad25a125f4d65086fd3f945c8bd04c402132d68b71a"
+  },
+  "processed_data_archive_public": false,
+  "configuration": {
+    "file": "notebooks/sections.json",
+    "sha256": "3d8c86246b351245223e6c1c85cde08ccb80f35a2ff69565b90940027d92cd16",
+    "section_count": 7,
+    "epochs": 120,
+    "display_training_seed": 123,
+    "cross_modal_neighbors": {
+      "A1": 4,
+      "B1": 4,
+      "C1": 4,
+      "mPD3_SN": 6,
+      "mPD4_SN": 6,
+      "LC091": 6,
+      "BC_515_S1": 6
+    }
   }
 }
