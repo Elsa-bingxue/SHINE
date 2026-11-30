@@ -126,10 +126,8 @@ The propagation operator is derived from hypergraph incidence:
 Hyperedges are fixed neighborhoods in balanced RNA/MSI PC space, at sizes 5
 and 20 including the center. Shared memberships and degree normalization
 determine the propagation weights. Physical neighbors are represented
-separately in the spatial encoders and local cross-modal mask. The operator
-is fixed and linear before the final ReLU; higher-order refers to the
-multi-spot membership structure, not greater expressivity than a GCN using
-the same operator.
+separately in the spatial encoders and local cross-modal mask. Fusion applies
+the propagation operator followed by ReLU.
 
 The earlier `shine.model`, `shine.preprocess` and `shine.Training` modules remain
 available. The 120-epoch `original` objective above is distinct from the older
